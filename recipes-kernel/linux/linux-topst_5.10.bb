@@ -19,7 +19,7 @@ SRC_URI:append:tcc805x = " \
 
 TOPST_BRANCH:tcc805x = "release/d3/1.3.0"
 TOPST_BRANCH:tcc750x = "release/ai/1.1.0"
-SRCREV:tcc805x = "018207cbab89061e1d1b9fff28c615e0a54d8584"
+SRCREV:tcc805x = "54ba4abfb82bbd8b3e8df53aea1eed2e5055b7c3"
 SRCREV:tcc750x = "472e4ace530b9a9ff86dd1c535b8e8ab2c9c84d8"
 
 LIC_FILES_CHKSUM = "file://COPYING;md5=6bc538ed5bd9a7fc9398086aedcd7e46"
